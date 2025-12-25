@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Item Filter</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="search-bar">
+            <input type="text" class="search-item" placeholder="Search Products...">
+            <button class="search" >Search</button>
+        </div>
+        <div class="buttons">
+            <button class="button-items" onclick="filterProducts('all')">
+                All
+            </button>
+            <button class="button-items" onclick="filterProducts('Top Wear')">
+                Top Wear
+            </button>
+            <button class="button-items" onclick="filterProducts('Bottom Wear')">
+                Bottom Wear
+            </button>
+            <button class="button-items" onclick="filterProducts('Foot Wear')">
+                Foot Wear
+            </button>
+            <button class="button-items" onclick="filterProducts('Shoes')">
+                Shoes
+            </button>
+            <button class="button-items" onclick="filterProducts('Jackets')">
+                Jackets
+            </button>
+        </div>
+    </div>
+    <div id="products">
+
+    </div>
+    <script src="./script.js"/>
+</body>
+</html>
